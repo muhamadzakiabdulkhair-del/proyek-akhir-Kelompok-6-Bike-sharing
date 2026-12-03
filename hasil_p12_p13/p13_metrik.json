@@ -1,0 +1,93 @@
+{
+  "varian_terpilih": 1,
+  "nama_varian": "Dasar",
+  "anggota": "(Muhamad Zaki Abdul Khair, 2488010053)",
+  "mae": 105.81819017733173,
+  "rmse": 141.02106587011414,
+  "r2": 0.38314743846229027,
+  "r2_garis_dasar": -0.00039583110859120474,
+  "sidik_jari_uji": "107dcfbcc361cc41",
+  "penskalaan_mengubah_prediksi": false,
+  "perbandingan_varian": [
+    {
+      "varian": "Garis dasar (rata-rata)",
+      "MAE": 141.57567608100774,
+      "RMSE": 179.58879780119744,
+      "R2": -0.00039583110859120474
+    },
+    {
+      "varian": "Dasar",
+      "MAE": 105.81819017733173,
+      "RMSE": 141.02106587011414,
+      "R2": 0.38314743846229027
+    },
+    {
+      "varian": "Perlakuan Data",
+      "MAE": 106.06902641821604,
+      "RMSE": 141.1357668355176,
+      "R2": 0.3821435833578236
+    }
+  ],
+  "rincian_varian": {
+    "1": {
+      "varian": 1,
+      "nama": "Dasar",
+      "anggota": "(Muhamad Zaki Abdul Khair, 2488010053)",
+      "fitur_numerik": [
+        "season",
+        "yr",
+        "mnth",
+        "hr",
+        "holiday",
+        "weekday",
+        "workingday",
+        "weathersit",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed"
+      ],
+      "fitur_kategorik": [],
+      "baris_latih": 13885,
+      "mae": 105.81819017733173,
+      "rmse": 141.02106587011414,
+      "r2": 0.38314743846229027,
+      "r2_latih": 0.3912707388979699,
+      "cv_rata": 0.3895358451697599,
+      "cv_simpangan": 0.016461450463309525,
+      "sidik_jari_uji": "107dcfbcc361cc41",
+      "catatan": "Seluruh fitur numerik apa adanya, imputasi median, tanpa penskalaan dan tanpa kolom kategorik."
+    },
+    "2": {
+      "varian": 2,
+      "nama": "Perlakuan Data",
+      "anggota": "(Fadheel Abdillah Husen, 2488010013)",
+      "fitur_numerik": [
+        "season",
+        "yr",
+        "mnth",
+        "hr",
+        "holiday",
+        "weekday",
+        "workingday",
+        "weathersit",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed"
+      ],
+      "fitur_kategorik": [],
+      "baris_latih": 13216,
+      "mae": 106.06902641821604,
+      "rmse": 141.1357668355176,
+      "r2": 0.3821435833578236,
+      "r2_latih": 0.3875537952926932,
+      "cv_rata": 0.3857483840175008,
+      "cv_simpangan": 0.017141148316265488,
+      "sidik_jari_uji": "107dcfbcc361cc41",
+      "baris_dibuang": 669,
+      "persen_dibuang": 4.82,
+      "catatan": "Pencilan IQR dibuang dari data latih (669 baris, 4.8%), lalu fitur numerik diskalakan."
+    }
+  }
+}

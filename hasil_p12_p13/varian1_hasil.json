@@ -1,0 +1,29 @@
+{
+  "varian": 1,
+  "nama": "Dasar",
+  "anggota": "(Muhamad Zaki Abdul Khair, 2488010053)",
+  "fitur_numerik": [
+    "season",
+    "yr",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "fitur_kategorik": [],
+  "baris_latih": 13885,
+  "mae": 105.81819017733173,
+  "rmse": 141.02106587011414,
+  "r2": 0.38314743846229027,
+  "r2_latih": 0.3912707388979699,
+  "cv_rata": 0.3895358451697599,
+  "cv_simpangan": 0.016461450463309525,
+  "sidik_jari_uji": "107dcfbcc361cc41",
+  "catatan": "Seluruh fitur numerik apa adanya, imputasi median, tanpa penskalaan dan tanpa kolom kategorik."
+}
