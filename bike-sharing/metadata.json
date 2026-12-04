@@ -1,0 +1,136 @@
+{
+  "judul_aplikasi": "Prediksi Jumlah Penyewaan Sepeda",
+  "target": "cnt",
+  "label_target": "Perkiraan jumlah penyewaan sepeda",
+  "satuan_target": "penyewaan sepeda",
+  "kolom_numerik": [
+    "season",
+    "yr",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "kolom_kategorik": [],
+  "kategori_opsi": {},
+  "rentang_numerik": {
+    "season": {
+      "min": 1.0,
+      "max": 4.0,
+      "median": 3.0,
+      "bulat": true
+    },
+    "yr": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0,
+      "bulat": true
+    },
+    "mnth": {
+      "min": 1.0,
+      "max": 12.0,
+      "median": 7.0,
+      "bulat": true
+    },
+    "hr": {
+      "min": 0.0,
+      "max": 23.0,
+      "median": 12.0,
+      "bulat": true
+    },
+    "holiday": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "bulat": true
+    },
+    "weekday": {
+      "min": 0.0,
+      "max": 6.0,
+      "median": 3.0,
+      "bulat": true
+    },
+    "workingday": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0,
+      "bulat": true
+    },
+    "weathersit": {
+      "min": 1.0,
+      "max": 3.0,
+      "median": 1.0,
+      "bulat": true
+    },
+    "temp": {
+      "min": 0.02,
+      "max": 0.98,
+      "median": 0.5,
+      "bulat": false
+    },
+    "atemp": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.4848,
+      "bulat": false
+    },
+    "hum": {
+      "min": 0.08,
+      "max": 1.0,
+      "median": 0.63,
+      "bulat": false
+    },
+    "windspeed": {
+      "min": 0.0,
+      "max": 0.8507,
+      "median": 0.1642,
+      "bulat": false
+    }
+  },
+  "label_kolom": {
+    "season": "Musim (1–4)",
+    "yr": "Tahun (0 = 2011, 1 = 2012)",
+    "mnth": "Bulan (1–12)",
+    "hr": "Jam (0–23)",
+    "holiday": "Hari libur (0 = tidak, 1 = ya)",
+    "weekday": "Hari dalam minggu (0–6)",
+    "workingday": "Hari kerja (0 = tidak, 1 = ya)",
+    "weathersit": "Kondisi cuaca (kode 1–4)",
+    "temp": "Suhu (skala dataset)",
+    "atemp": "Suhu terasa (skala dataset)",
+    "hum": "Kelembapan (skala dataset)",
+    "windspeed": "Kecepatan angin (skala dataset)"
+  },
+  "varian": {
+    "1": {
+      "nama": "Dasar",
+      "anggota": "(Muhamad Zaki Abdul Khair, 2488010053)",
+      "file_model": "varian1.joblib",
+      "baris_latih": 13885,
+      "mae": 105.81819017733173,
+      "rmse": 141.02106587011414,
+      "r2": 0.38314743846229027,
+      "catatan": "Seluruh fitur numerik apa adanya, imputasi median, tanpa penskalaan dan tanpa kolom kategorik."
+    },
+    "2": {
+      "nama": "Perlakuan Data",
+      "anggota": "(Fadheel Abdillah Husen, 2488010013)",
+      "file_model": "varian2.joblib",
+      "baris_latih": 13216,
+      "mae": 106.06902641821604,
+      "rmse": 141.1357668355176,
+      "r2": 0.3821435833578236,
+      "catatan": "Pencilan IQR dibuang dari data latih (669 baris, 4.8%), lalu fitur numerik diskalakan."
+    }
+  },
+  "sumber_dataset": "https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset",
+  "sidik_jari_uji": "107dcfbcc361cc41",
+  "versi_sklearn": "1.9.1",
+  "tanggal_latih": "2026-12-04"
+}
