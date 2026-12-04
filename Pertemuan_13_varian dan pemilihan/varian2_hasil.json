@@ -1,0 +1,31 @@
+{
+  "varian": 2,
+  "nama": "Perlakuan Data",
+  "anggota": "(Fadheel Abdillah Husen, 2488010013)",
+  "fitur_numerik": [
+    "season",
+    "yr",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "fitur_kategorik": [],
+  "baris_latih": 13216,
+  "mae": 106.06902641821604,
+  "rmse": 141.1357668355176,
+  "r2": 0.3821435833578236,
+  "r2_latih": 0.3875537952926932,
+  "cv_rata": 0.3857483840175008,
+  "cv_simpangan": 0.017141148316265488,
+  "sidik_jari_uji": "107dcfbcc361cc41",
+  "baris_dibuang": 669,
+  "persen_dibuang": 4.82,
+  "catatan": "Pencilan IQR dibuang dari data latih (669 baris, 4.8%), lalu fitur numerik diskalakan."
+}
